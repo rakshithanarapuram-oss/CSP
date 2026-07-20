@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Games</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🎮 Games
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+
+</ul>
+
+</nav>
+
+<section class="features">
+
+<h2 class="title">
+Awareness Games
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Memory Game</h3>
+
+<button onclick="memoryGame()">
+Play
+</button>
+
+<p id="memoryResult"></p>
+
+</div>
+
+<div class="card">
+
+<h3>Spin Wheel</h3>
+
+<button onclick="spinWheel()">
+Spin
+</button>
+
+<p id="spinResult"></p>
+
+</div>
+
+<div class="card">
+
+<h3>Puzzle Game</h3>
+
+<button onclick="puzzleGame()">
+Start Puzzle
+</button>
+
+<p id="puzzleResult"></p>
+
+</div>
+<div class="card">
+
+<h3>🔤 Word Scramble</h3>
+
+<button onclick="wordScramble()">
+Play
+</button>
+
+<p id="scrambleResult"></p>
+
+</div>
+<div class="card">
+
+<h3>✅ True or False</h3>
+
+<button onclick="trueFalse()">
+Play
+</button>
+
+<p id="trueFalseResult"></p>
+
+</div>
+<div class="card">
+
+<h3>🎯 Guess the Food</h3>
+
+<button onclick="guessFood()">
+Play
+</button>
+
+<p id="guessFoodResult"></p>
+
+</div>
+<div class="card">
+<h3>🪙 Healthy Food Score Challenge</h3>
+<button onclick="foodCoinGame()">Play Game</button>
+<p id="foodCoinResult"></p>
+</div>
+<div class="card">
+    <h3>🏆 Total Awareness Points</h3>
+
+    <p>🍽 Save Food: <span id="saveFoodTotal">0</span></p>
+    <p>🥗 Eat Healthy: <span id="healthyTotal">0</span></p>
+    <p>🏃 Stay Fit: <span id="stayFitTotal">0</span></p>
+    <p>🎮 Games: <span id="gamesTotal">0</span></p>
+
+    <hr>
+
+    <h2>⭐ Grand Total: <span id="grandTotal">0</span></h2>
+    <h3>🏅 Badge : <span id="badgeName">Beginner</span></h3>
+
+<h3>📜 Certificate :
+<span id="certificateStatus">Locked</span></h3>
+
+<button id="certificateBtn"
+onclick="showCertificate()"
+style="display:none;">
+📜 View Certificate
+</button>
+<div id="certificateResult" style="margin-top:20px;"></div>
+</div>
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+<!-- Certificate Popup -->
+<div id="certificatePopup" class="popup">
+
+    <div class="popup-content">
+
+        <span class="close" onclick="closeCertificate()">&times;</span>
+
+        <div id="certificateBody"></div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
